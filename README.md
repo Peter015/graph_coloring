@@ -7,4 +7,4 @@ where each graph can not have 2 adjacent nodes the same color.
 
 The search space checks whether the coloring is valid for each color
 of a node, and returns a valid coloring or raises an exception when a
-valid coloring is found.D
+valid coloring is found.
