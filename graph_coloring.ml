@@ -68,7 +68,6 @@ let valid_coloring (c:coloring) ((nodes,edges): graph) : bool =
        | _ -> check_edges rest
   in check_edges edges
 
-(* write color_option here *)
 let color_option (g : graph) : coloring option =
   let rec try_graph (partial_coloring : coloring) (rest_nodes : node list) =
     if (rest_nodes = []) && (valid_coloring partial_coloring g) then Some partial_coloring
@@ -90,7 +89,6 @@ let color_option (g : graph) : coloring option =
 
 exception FoundColoring of coloring
 
-(* write color_exception here *)
 let color_exception (g : graph) : unit =
   let rec try_graph (partial_coloring : coloring) (rest_nodes : node list) =
     if (rest_nodes = []) && (valid_coloring partial_coloring g)
